@@ -1,0 +1,17 @@
+E:\MYsoft\Battery\bin\Debug\net10.0-windows\WirelessBatteryMonitor.exe
+E:\MYsoft\Battery\bin\Debug\net10.0-windows\WirelessBatteryMonitor.deps.json
+E:\MYsoft\Battery\bin\Debug\net10.0-windows\WirelessBatteryMonitor.runtimeconfig.json
+E:\MYsoft\Battery\bin\Debug\net10.0-windows\WirelessBatteryMonitor.dll
+E:\MYsoft\Battery\bin\Debug\net10.0-windows\WirelessBatteryMonitor.pdb
+E:\MYsoft\Battery\bin\Debug\net10.0-windows\HidSharp.dll
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.csproj.AssemblyReference.cache
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.GeneratedMSBuildEditorConfig.editorconfig
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.AssemblyInfoInputs.cache
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.AssemblyInfo.cs
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.csproj.CoreCompileInputs.cache
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\Wireless.9AFC6BB7.Up2Date
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.dll
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\refint\WirelessBatteryMonitor.dll
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.pdb
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\WirelessBatteryMonitor.genruntimeconfig.cache
+E:\MYsoft\Battery\obj\Debug\net10.0-windows\ref\WirelessBatteryMonitor.dll
